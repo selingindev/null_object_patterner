@@ -7,15 +7,11 @@ public class CookieFactory {
 
         Carrinho carrinho = new Carrinho();
         carrinho.setNomeUser("Arthur");
-        carrinho.setQuantidade("2");
-        carrinho.setValor("50.00");
+        carrinho.setQuantidade("3");
+        carrinho.setValor("70.00");
 
-         Carrinho carrinho1 = new Carrinho();
-        carrinho.setNomeUser(null);
-        carrinho.setQuantidade(null);
-        carrinho.setValor(null);
 
-        if(carrinho == null){
+        if(carrinho.getValor() == null){
             return new CarrinhoNulo();
         }
 

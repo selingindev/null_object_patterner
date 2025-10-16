@@ -6,11 +6,11 @@ import java.util.Map;
 public class ApresentacaoCarrinho {
 
     public void preencherCarrinho() {
-        Carrinho carrinho = CookieFactory.ciarCarrinho();
+        Carrinho carrinho = CookieFactory.criarCarrinho();
 
         Map<String, String> map = new HashMap<>();
 
-        if (carrinho != null) {
+        if (carrinho.valor != null) {
             map.put("quantidade", carrinho.getQuantidade());
             map.put("valor", carrinho.getValor());
 
@@ -19,11 +19,12 @@ public class ApresentacaoCarrinho {
             map.put("valor", "0");
         }
         if (map.get("nomeUser") == null) {
-            if (carrinho != null) {
-             map.put("nomeUser", carrinho.getNomeUser());
+            if (carrinho.valor != null) {
+                map.put("nomeUser", carrinho.getNomeUser());
             } else {
                 System.out.println("NÃO LOGADO, FAÇA O LOGIN");
                 /* <a> href=login.jsp>Login</a> */
+                map.put("nomeUser", "Visitante");
             }
         } else {
             map.put("nomeUser", carrinho.getNomeUser());

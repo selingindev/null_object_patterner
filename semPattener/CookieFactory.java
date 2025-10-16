@@ -2,7 +2,7 @@ package semPattener;
 
 public class CookieFactory {
 
-    public static Carrinho ciarCarrinho(/*HttpServletRequest request*/) {
+    public static Carrinho criarCarrinho(/*HttpServletRequest request*/) {
         /* Carrinho carrinho = recuperarCarrinhCookie(request) */
 
         Carrinho carrinho = new Carrinho();
@@ -11,9 +11,9 @@ public class CookieFactory {
         carrinho.setValor("50.00");
 
          Carrinho carrinho1 = new Carrinho();
-        carrinho.setNomeUser(null);
-        carrinho.setQuantidade(null);
-        carrinho.setValor(null);
+        carrinho1.setNomeUser(null);
+        carrinho1.setQuantidade(null);
+        carrinho1.setValor(null);
 
 
         return carrinho;
