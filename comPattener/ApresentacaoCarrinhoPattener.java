@@ -3,7 +3,7 @@ package comPattener;
 import java.util.HashMap;
 import java.util.Map;
 
-public class ApresentacaoCarrinho {
+public class ApresentacaoCarrinhoPattener {
 
     public void preencherCarrinho() {
         Carrinho carrinho = CookieFactory.ciarCarrinho();
@@ -23,6 +23,7 @@ public class ApresentacaoCarrinho {
         } else {
             map.put("nomeUser", carrinho.getNomeUser());
         }
+    
         System.out.println("DADOS DO CARRINHO: ");
         System.out.println("Nome: " + map.get("nomeUser"));
         System.out.println("Quantidade: " + map.get("quantidade"));
